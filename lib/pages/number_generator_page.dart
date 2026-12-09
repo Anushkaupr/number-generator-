@@ -1,7 +1,7 @@
 
 import 'package:material_ui/material_ui.dart';
-import '../models/number_generator_model.dart';
-import '../widgets/number_button_widget.dart';
+import '../../models/number_generator_model.dart';
+import '../../widgets/number_button_widget.dart';
 
 class NumberGeneratorPage extends StatefulWidget {
   const NumberGeneratorPage({super.key});
